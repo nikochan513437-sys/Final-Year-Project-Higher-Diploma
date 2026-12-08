@@ -1,1 +1,1 @@
-# FYP
+In the right hand side there is "Releases", click into the Game Build, and then click only the "OpenGameHere.zip" folder to download the game, unzip the folder and then click into "Build" folder, and click the "FYP.exe"
