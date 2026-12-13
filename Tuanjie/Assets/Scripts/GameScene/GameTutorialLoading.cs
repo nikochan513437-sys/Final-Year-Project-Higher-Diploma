@@ -20,7 +20,7 @@ public class GameTutorialLoading : MonoBehaviour
     public ButtonCheck ButtonCheck;
     public AnimationToggle AnimationToggle;
     public CargoHandling cargoHandling;
-
+    public PMCNumberConfirm pmcConfirm;
 
 
     void Start()
@@ -103,12 +103,14 @@ public class GameTutorialLoading : MonoBehaviour
         if (!doOnce)
         {
             PlayerMovement.SetActive(true);
-            ChangeHintText("Walk over and check the PMC number of the contour");
+            ChangeHintText("Check the PMC number at the lower-left of the contour");
             worldCanvasControl.ControlWorldObj("On", 1);
+            pmcConfirm.StartCheck();
             doOnce = true;
             
         }
-        if (DetactLine.playerDetact) {
+        if (pmcConfirm.confirmed)
+        {
             stageFinish = true;
             worldCanvasControl.ControlWorldObj("Off", 1);
         }

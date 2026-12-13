@@ -4,14 +4,14 @@
 
             Before version: the cargo's moving based on the World transform information, which is hard
                             to understand the corresponding transform info to the new wanted position
-                            e.g. public float targetZ = 8f; where is 8f ??? Whatif I want a little bit 
+                            e.g. public float targetZ = 8f; where is 8f ? Whatif I want a little bit 
                             backwards? 7f or 7.5f? (who knows?)
 
             Update: the cargo now moving based on the "waypoint..." empty object position in game scene, so
                     if in the future, you want to change the finish point of the moving cargo, just move the
                     empty object "waypoint..." to where you want, then the moving routine will be changed automatically
             
-            Added: 2 empty objects "waypoint1" and "waypoint2" in the world ;
+            Added: 2 empty objects "waypoint1" and "waypoint2" in the world
 
 */
 using UnityEngine;

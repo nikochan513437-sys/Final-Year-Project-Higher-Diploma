@@ -294,6 +294,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1182636656}
+  - {fileID: 604573323}
   m_Father: {fileID: 786678995}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
@@ -2615,6 +2616,86 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa83baa0c768f7447a9ddbd5ec60d2a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &604573322
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 7
+  m_Component:
+  - component: {fileID: 604573323}
+  - component: {fileID: 604573325}
+  - component: {fileID: 604573324}
+  m_Layer: 5
+  m_HasEditorInfo: 1
+  m_Name: PMCPromptText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &604573323
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 604573322}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.085, y: 1.75, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 44227433}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1180, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &604573324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 604573322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_FontSize: 28
+    m_FontStyle: 0
+    m_BestFit: 0
+    m_MinSize: 0
+    m_MaxSize: 222
+    m_Alignment: 8
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: 
+--- !u!222 &604573325
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 604573322}
+  m_CullTransparentMesh: 1
 --- !u!1001 &663075341
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3981,6 +4062,7 @@ GameObject:
   - component: {fileID: 1155010020}
   - component: {fileID: 1155010021}
   - component: {fileID: 1155010022}
+  - component: {fileID: 1155010023}
   m_Layer: 0
   m_HasEditorInfo: 1
   m_Name: TutorialGameManager
@@ -4026,6 +4108,7 @@ MonoBehaviour:
   ButtonCheck: {fileID: 1155010022}
   AnimationToggle: {fileID: 553771594}
   cargoHandling: {fileID: 2128586890}
+  pmcConfirm: {fileID: 1155010023}
 --- !u!114 &1155010020
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4076,6 +4159,29 @@ MonoBehaviour:
   zoneSelectButton: 0
   load_upButton: 0
   load_downButton: 0
+--- !u!114 &1155010023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155010017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 498e2919275a51547942951346845efd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gameTutorialLoading: {fileID: 1155010019}
+  pmcLabel: {fileID: 1134276788}
+  lookAngle: 12
+  lookTime: 1
+  maxDistance: 10
+  promptText: {fileID: 604573324}
+  askText: Are you sure this is the right PMC number?
+  promptMsg: Press A to confirm, Press B to not confirm
+  isLooking: 0
+  isAsking: 0
+  confirmed: 0
 --- !u!1 &1182636655
 GameObject:
   m_ObjectHideFlags: 0
