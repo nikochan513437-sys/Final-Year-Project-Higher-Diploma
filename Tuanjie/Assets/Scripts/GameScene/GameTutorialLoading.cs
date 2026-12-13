@@ -203,7 +203,7 @@ public class GameTutorialLoading : MonoBehaviour
             ChangeHintText("Now drag the joystick to IN");
             doOnce = true;
         }
-        if (cargoHandling.hasStoppedZ) {
+        if (cargoHandling.stage1Done) {
             stageFinish = true;
             ChangeHintText("test1");
         }
@@ -212,10 +212,10 @@ public class GameTutorialLoading : MonoBehaviour
     {
         if (!doOnce)
         {
-            ChangeHintText("Now drag the joystick to LEFT");
+            ChangeHintText("Now drag the joystick to FWD");
             doOnce = true;
         }
-        if (cargoHandling.hasStoppedX)
+        if (cargoHandling.stage2Done)
         {
             stageFinish = true;
             ChangeHintText("Congratulation! You complted this tutorial");

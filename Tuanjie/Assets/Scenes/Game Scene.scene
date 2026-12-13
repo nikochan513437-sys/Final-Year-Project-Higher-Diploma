@@ -216,23 +216,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: 0.7072302
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: -0.7069834
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7071067
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.7071068
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -89.98
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -3445,6 +3445,38 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 4102345539251209327, guid: f13c9b5da8bc7654bab8bccda5ffa901, type: 3}
   m_PrefabInstance: {fileID: 2128586885}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &968807106
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 7
+  m_Component:
+  - component: {fileID: 968807107}
+  m_Layer: 0
+  m_HasEditorInfo: 1
+  m_Name: waypoint2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &968807107
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 968807106}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.69, y: -0.05, z: 7.49}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &990672115
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5119,7 +5151,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1693504064}
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 1.03}
+  m_LocalPosition: {x: 0, y: 0, z: 1.439}
   m_LocalScale: {x: 0.011570401, y: 0.00946325, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5222,6 +5254,38 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: -3585283325830417565, guid: f13c9b5da8bc7654bab8bccda5ffa901, type: 3}
   m_PrefabInstance: {fileID: 2128586885}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1816983828
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 7
+  m_Component:
+  - component: {fileID: 1816983829}
+  m_Layer: 0
+  m_HasEditorInfo: 1
+  m_Name: waypoint1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1816983829
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1816983828}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.05, z: 7.49}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1848185342
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6700,12 +6764,12 @@ MonoBehaviour:
   Cargo: {fileID: 1977791580}
   gameTutorialLoading: {fileID: 1155010019}
   moveSpeed: 1.5
-  targetZ: 8
-  targetX: 15
-  reached1: 0
-  reached2: 0
-  hasStoppedZ: 0
-  hasStoppedX: 0
+  waypoint1: {fileID: 1816983829}
+  stage7Dir: 2
+  waypoint2: {fileID: 968807107}
+  stage8Dir: 4
+  stage1Done: 0
+  stage2Done: 0
   moveAudioSource: {fileID: 1977791584}
 --- !u!1001 &2144331568
 PrefabInstance:
@@ -19085,3 +19149,5 @@ SceneRoots:
   - {fileID: 1630514914}
   - {fileID: 2144331568}
   - {fileID: 493427636}
+  - {fileID: 1816983829}
+  - {fileID: 968807107}
